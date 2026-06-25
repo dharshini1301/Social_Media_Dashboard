@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Instagram Posts</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Instagram Posts</h1>
+    <h3>Total Posts: {{ total_posts }}</h3>
+
+    <ul>
+        {% for post in posts %}
+            <li>{{ post }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Create New Post</h2>
+
+<form action="/create-instagram-post" method="post">
+    <input type="text" name="post_text" placeholder="Enter Instagram Post">
+    <button type="submit">Post</button>
+</form>
+
+    <a href="/">Back to Dashboard</a>
+</body>
+</html>
